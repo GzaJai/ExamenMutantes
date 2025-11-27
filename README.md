@@ -10,7 +10,7 @@ Este proyecto implementa la verificación de ADN mutante, almacenamiento en base
 1. Clonar el repositorio:
 
 ```bash
-   git clone <URL_DEL_REPO>
+   git clone https://github.com/GzaJai/ExamenMutantes
 ````
 
 2. Entrar al directorio:
